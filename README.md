@@ -2,12 +2,16 @@
 
 An interactive browser game based on a cute isometric Christmas market illustration filled with costumed cats.
 
-## How to play
-- Open `index.html` in any browser
-- Click on the cats to earn Christmas Cheer!
-
-## Play online
-Enable GitHub Pages in the repository settings (Pages → Deploy from branch → main / root) to get a public link like:
+## Play
+Once GitHub Pages is enabled, visit:
 https://jacly.github.io/cat-christmas-market-game/
 
-Enjoy the cozy market!
+## How to play
+- Tap or click the cats to earn Christmas Cheer
+- Build combos by clicking quickly
+- Works on desktop and mobile browsers
+
+## Enable online play
+1. Go to Settings → Pages
+2. Source: Deploy from a branch → main → / (root)
+3. Save — the link above will become live in a minute or two
